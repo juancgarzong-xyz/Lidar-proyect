@@ -1,0 +1,31 @@
+{
+  "description": "Rigid transform (OBJ coordinates, Y-up) mapping skyrock_2 into skyrock_1's frame, found with FPFH+RANSAC then colored ICP (scripts/align_scans.py).",
+  "skyrock_2_to_skyrock_1": [
+    [
+      0.962514,
+      0.0,
+      -0.27123,
+      -0.279111
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -0.107653
+    ],
+    [
+      0.27123,
+      0.0,
+      0.962514,
+      -0.354314
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "yaw_deg": -15.737496815057543,
+  "floor_height_obj_y": -1.3184
+}
